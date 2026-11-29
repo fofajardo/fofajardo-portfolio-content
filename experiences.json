@@ -10,6 +10,21 @@
     },
     {
       "tags": ["professional"],
+      "group": "uplb",
+      "title": "Instructor",
+      "organization": "Institute of Computer Science, University of the Philippines Los Baños",
+      "location": "Los Baños, Laguna, Philippines",
+      "locationType": "On-site",
+      "dateStart": "2026-10",
+      "links": [
+        {
+          "label": "View ICS faculty and staff page",
+          "url": "https://ics.uplb.edu.ph/faculty-staff/#:~:text=Francis%20Dominic%20O.%20Fajardo"
+        }
+      ]
+    },
+    {
+      "tags": ["professional"],
       "group": "mcp",
       "title": "Unified XUL Platform Contributor (C++ Developer)",
       "organization": "MCP",
