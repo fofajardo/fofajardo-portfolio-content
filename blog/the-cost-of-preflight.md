@@ -8,6 +8,10 @@ tags:
   - cors
   - web-performance
   - api-design
+ogImage: /blog-assets/the-cost-of-preflight/preview.jpg
+heroImage: /blog-assets/the-cost-of-preflight/preview.jpg
+heroHeight: 300px
+heroAlt: A close-up view of a laptop screen showing a coding and data analysis software interface in an indoor setting.
 discuss:
   reddit: "https://www.reddit.com/r/peyups/comments/1uscu8i/uplb_the_road_to_patience_why_amis_is_still_slow/"
   mastodon: "https://fosstodon.org/@fajardo/116883329929032145"

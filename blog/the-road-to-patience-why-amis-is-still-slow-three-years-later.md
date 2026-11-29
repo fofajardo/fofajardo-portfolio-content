@@ -8,7 +8,9 @@ tags:
   - cors
   - web-performance
   - api-design
-ogImage: /blog-assets/amis-is-still-slow/preview.png
+ogImage: /blog-assets/amis-is-still-slow/patience.png
+heroImage: /blog-assets/amis-is-still-slow/patience.png
+heroAlt: A picture showing one of UP SAIS' error messages, 'Patience'.
 discuss:
   reddit: "https://www.reddit.com/r/peyups/comments/1uscu8i/uplb_the_road_to_patience_why_amis_is_still_slow/"
   mastodon: "https://fosstodon.org/@fajardo/116883329929032145"
@@ -171,5 +173,3 @@ None of the issues discussed above require additional server capacity or a full 
 To all future and current UPLB computer science students: I've wanted to put this into writing for a while, and graduation finally gave me the time. Make of it what you will.
 
 **[Part 2](/blog/2026/08/the-cost-of-preflight) is now up!**
-
-![UP SAIS Patience](/blog-assets/amis-is-still-slow/patience.png "A picture showing one of UP SAIS' error messages, 'Patience'.")

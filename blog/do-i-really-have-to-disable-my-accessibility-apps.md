@@ -17,6 +17,10 @@ tags:
   - developer-options
   - kvaesitso
   - sd-maid
+ogImage: /blog-assets/do-i-really-have-to-disable-my-accessibility-apps/preview.jpg
+heroImage: /blog-assets/do-i-really-have-to-disable-my-accessibility-apps/preview.jpg
+heroHeight: 300px
+heroAlt: Person making an online payment using a smartphone and credit card indoors.
 ---
 
 <script>
