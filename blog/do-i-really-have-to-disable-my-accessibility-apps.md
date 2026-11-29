@@ -34,7 +34,7 @@ A lot of banking and finance apps in the Philippines are locking users out in th
 - **GoTyme Bank:** Does the exact same thing if [SD Maid SE](https://github.com/d4rken-org/sdmaid-se), an open-source cleaning tool for freeing up space and unwanted files, has accessibility access.
 - **Land Bank:** Refuses to run if any sideloaded app is using accessibility features.
 
-I get that scammers often trick regular users into installing shady apps that abuse accessibility permissions. Still, blanket-banning FOSS apps that use these permissions for a legitimate purpose is an annoyance. We, as users, should have the ability to at least dispute or challenge why having these apps installed are being used as a basis for blocking access.
+I understand that scammers often trick users into installing shady apps that misuse accessibility permissions. Still, blanket-banning FOSS apps that use these permissions for legitimate purposes is frustrating. Users should at least have a way to challenge a decision to block access simply because they have one of these apps installed with accessibility permissions enabled.
 
 ## Of course, there are _workarounds_
 
