@@ -24,7 +24,7 @@ tags:
   const no = '<span style="color: #2e7d32; font-weight: 600;">No</span>';
 </script>
 
-A lot of banking and finance apps in the Philippines are locking users out in the name of "security" simply because Developer Options or USB Debugging is turned on. As a developer, I actually use these tools for work. Assuming a phone is automatically compromised just because developer options are enabled is arguably a lazy, heavy-handed way to handle security. What bothers me even more is how these apps treat accessibility services, especially free and open-source (FOSS) apps installed outside the Google Play Store. Here are a few prominent examples:
+A lot of banking and finance apps in the Philippines are locking users out in the name of "security" simply because Developer Options or USB Debugging is turned on. As a developer, I actually use these tools for work. Assuming a phone is automatically compromised just because developer options are enabled is arguably a heavy-handed way to handle security. What bothers me even more is how these apps treat accessibility services, especially free and open-source (FOSS) apps installed outside the Google Play Store. Here are a few prominent examples:
 
 - **MariBank (formerly SeaBank):** Blocks access the moment it sees my launcher, [Kvaesitso](https://github.com/MM2-0/Kvaesitso), enabled under accessibility services. I literally only use that permission to double-tap my home screen to turn off the display.
 - **GoTyme Bank:** Does the exact same thing if [SD Maid SE](https://github.com/d4rken-org/sdmaid-se), an open-source cleaning tool for freeing up space and unwanted files, has accessibility access.
