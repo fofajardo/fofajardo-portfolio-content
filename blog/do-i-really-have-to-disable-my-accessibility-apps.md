@@ -39,7 +39,7 @@ The irony is that these restrictions are trivial to bypass, which shows how supe
 1. **Put banking apps in a Work Profile:** I moved MariBank, GoTyme Bank, and Land Bank into a separate Work Profile using [Insular](https://f-droid.org/packages/com.oasisfeng.island.fdroid/). Samsung's Secure Folder does the same thing. Because the profile is isolated, those apps can no longer see what has accessibility permissions on my main profile. As an added bonus, these apps would no longer have the ability to potentially access my phonebook\* (e.g., by me accidentally granting them the permission to do so).
 2. **Use a Quick Settings toggle for debugging:** For apps that complain about Developer Options, I use [DevSwitch](https://f-droid.org/packages/app.devswitch/). It puts tiles in my Quick Settings shade so I can flip Developer Options, USB Debugging, and Wireless Debugging off right before opening a banking app, then turn them right back on afterward.
 
-<sub>\* Does anyone still actually use the term "phonebook," or is that just my age showing? Should I be calling it the "Contacts list" instead? Lol.</sub>
+<sub>* Does anyone still actually use the term "phonebook," or is that just my age showing? Should I be calling it the "Contacts list" instead? Lol.</sub>
 
 ### Android 17 Finally Fixes Half the Problem
 
