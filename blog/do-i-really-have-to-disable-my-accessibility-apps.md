@@ -55,7 +55,7 @@ To quote the developer who made the commit (emphasis mine):
 
 ## Which Apps Do What
 
-Until Android 17 with this patch becomes the norm, here is where major Philippine banking and finance apps stand on developer settings and sideloaded accessibility tools. This list is not exhaustive and covers only those that I do have an account with.
+Until Android 17 with this patch becomes the norm, here is where several Philippine banking and finance apps stand on developer settings and sideloaded accessibility tools. This list is not exhaustive and covers only those that I do have an account with.
 
 ### Banking
 
