@@ -21,6 +21,8 @@ ogImage: /blog-assets/do-i-really-have-to-disable-my-accessibility-apps/preview.
 heroImage: /blog-assets/do-i-really-have-to-disable-my-accessibility-apps/preview.jpg
 heroHeight: 300px
 heroAlt: Person making an online payment using a smartphone and credit card indoors.
+discuss:
+  mastodon: https://fosstodon.org/@fajardo/117699673669057807
 ---
 
 <script>
